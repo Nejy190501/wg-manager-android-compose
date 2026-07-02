@@ -1,15 +1,38 @@
+# Built APKs and bundles
+*.apk
+*.aab
+*.ap_
+
+# Gradle
 *.iml
-.gradle
+.gradle/
+/build/
+/app/build/
 /local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+local.properties
+
+# IDE — Android Studio / IntelliJ
+/.idea/
+.idea/
+*.iws
+*.ipr
+
+# Visual Studio / VS Code
+/.vs/
+.vs/
+/.vscode/
+.vscode/
+
+# OS generated files
 .DS_Store
-/build
+Thumbs.db
+desktop.ini
+
+# Build outputs
 /captures
 .externalNativeBuild
 .cxx
-local.properties
+build_output.txt
+
+# Firebase (keep google-services.json in app/ but ignore sensitive exports)
+# firebase_database.json  ← uncomment if you want to exclude

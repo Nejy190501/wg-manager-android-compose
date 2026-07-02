@@ -1,182 +1,263 @@
-﻿# WG Manager — Intelligente WG-Verwaltung
+# 🏠 WG Manager — Smart Shared Living
 
-> **Kurs:** App Entwicklung mit Android — HWR Berlin  
-> **Semester:** SoSe 2026  
-> **Dozent:** Prof. Holger Zimmermann
+> **Course:** App Development with Android — HWR Berlin, Summer 2026
+> **Supervisor:** Prof. Holger Zimmermann
 
----
-
-## Gruppenmitglieder
-
-Das Projekt wurde von **Jean Yves Nkwane Ebongue - Matrikelnummer: 77201393552** entwickelt:
-
----
-
-## Projektbeschreibung
-
-**WG Manager** ist eine Android-App zur umfassenden Verwaltung einer Wohngemeinschaft.  
-Die App ermöglicht Mitbewohnern, alle organisatorischen Aspekte des Zusammenlebens digital abzubilden — von der Einkaufsplanung über den Putzplan bis hin zur Finanzverwaltung.
-
-### Kernfeatures
-
-- **Authentifizierung (Demo-fähig)** — Muster-Zugangsdaten pro Rolle (User/Admin/Super Admin), Login/Registrierung/Passwort-Reset/2FA-UI
-- **Dashboard** — Statusanzeige aller Mitbewohner, Quick-Actions, nächstes Event
-- **Einkaufsmanagement** — Gemeinsame Einkaufsliste, Preise, Kostenaufteilung (faire Bilanz), Schulden begleichen
-- **Putzplan** — Aufgaben-Rotation zwischen Mitbewohnern, Streak-System, XP-Punkte
-- **Kalender** — Gemeinsamer WG-Kalender mit Event-Typen (Party, Ruhezeit, Besuch)
-- **Essensplaner** — Wochenplan mit Rezepten und automatischer Zutatenliste für den Einkauf
-- **Vorratskammer** — Bestandsverwaltung (Voll/Niedrig/Leer)
-- **Fixkosten** — Monatliche Kosten mit automatischer Aufteilung pro Kopf
-- **Tresor (Vault)** — Gemeinsame sensible Daten (WiFi-Passwort, IBAN, Türcode)
-- **Belohnungs-Shop** — Punkte einlösen für WG-Vorteile
-- **Wall of Fame** — Leaderboard mit Kudos/Shame-System und Abzeichen
-- **Schwarzes Brett** — Beschwerden, Lob und Umfragen mit Abstimmung
-- **Gäste-Pässe** — QR-artige Zugangs-Codes für Besucher mit WiFi-Freigabe
-- **Smart Home** — Szenen-Steuerung (Movie Night, Party Mode, Study Time etc.)
-- **Crew-Verwaltung** — Mitgliederliste, Rollen, WG-Beitritt per Code
-- **Onboarding** — Geführte Schritte für neue Mitbewohner
-- **Super-Admin-Panel** — WG-übergreifende Verwaltung, Impersonation, Wartungsmodus
-- **Analytics** — Statistiken zu erledigten Aufgaben, Ausgaben, Top-Beitragende
-- **WG-Finder** — Öffentliche WG-Suche mit Ausstattung und Beitrittsanfragen
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?logo=jetpack-compose&logoColor=white)](https://developer.android.com/jetpack/compose)
+[![Firebase](https://img.shields.io/badge/Firebase-Realtime_DB-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![Android](https://img.shields.io/badge/Android-8.0%2B_(API_26)-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
 
-## Technischer Aufbau
+## 📱 About
 
-### Tech-Stack
+**WG Manager** is a comprehensive Android app for managing shared apartments (*Wohngemeinschaft*).
+It digitizes every aspect of co-living — from shopping lists and cleaning schedules to finance tracking, a shared vault, and even smart home scene control.
 
-| Komponente              | Technologie                                |
-| ----------------------- | ------------------------------------------ |
-| Sprache                 | Kotlin 2.2.10                              |
-| UI-Framework            | Jetpack Compose (Material 3)               |
-| Architektur             | Single-Activity, zustandsbasierte Navigation |
-| Cloud-Datenbank         | Firebase Realtime Database (teilweise angebunden) |
-| Authentifizierung       | Muster-Login mit Demo-Accounts (Firebase Auth nur teilweise angebunden) |
-| Lokale Datenbank        | SQLite nur vorbereitet (aktuell nicht aktiv genutzt) |
-| Min. Android-Version    | API 26 (Android 8.0)                       |
-| Build-System            | Gradle (Kotlin DSL), AGP 9.0.0            |
+Built with **Kotlin**, **Jetpack Compose (Material 3)**, and **Firebase**, the app features **20 screens**, **16 data models**, and a **role-based access system** (User / Admin / Super Admin).
 
+---
 
-**Ablauf:**
-1. Beim App-Start wird versucht, Daten von **Firebase** zu laden
-2. Bei Erfolg: Daten werden im App-State bereitgestellt (Demo-/Projektstand)
-3. Bei Firebase-Fehler: Daten werden aus Mock-Daten geladen (Demo-/Offline-Modus)
-4. SQLite war als lokaler Cache vorbereitet, wurde im aktuellen Projektstand aber nicht aktiv genutzt
+## ✨ Features
 
-### Projektstruktur
+<table>
+<tr>
+<td width="50%">
+
+### 🔐 Authentication
+- Demo-ready credentials per role
+- Login / Register / Password Reset / 2FA UI
+
+### 📊 Dashboard
+- Roommate status overview
+- Quick actions & next event
+
+### 🛒 Shopping Management
+- Shared shopping list with prices
+- Fair cost splitting & debt settlement
+
+### 🧹 Cleaning Schedule
+- Task rotation between roommates
+- Streak system & XP points
+
+### 📅 Calendar
+- Shared WG calendar
+- Event types: Party, Quiet Time, Visitors
+
+### 🍽️ Meal Planner
+- Weekly plan with recipes
+- Auto-generated ingredient list for shopping
+
+</td>
+<td width="50%">
+
+### 🏪 Pantry
+- Inventory tracking (Full / Low / Empty)
+
+### 💰 Recurring Costs
+- Monthly costs with automatic per-person split
+
+### 🔒 Vault
+- Shared sensitive data (WiFi, IBAN, door code)
+
+### 🏆 Wall of Fame
+- Leaderboard with Kudos/Shame system & badges
+
+### 🎁 Rewards Shop
+- Redeem points for WG perks
+
+### 📋 Blackboard
+- Complaints, praise & polls with voting
+
+### 🏠 Smart Home
+- Scene control (Movie Night, Party Mode, Study Time)
+
+### 👤 And More...
+- Guest passes, WG Finder, Onboarding, Analytics, Super Admin Panel
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+| Component | Technology |
+|-----------|-----------|
+| **Language** | Kotlin 2.2.10 |
+| **UI Framework** | Jetpack Compose (Material 3) |
+| **Architecture** | Single-Activity, state-based navigation |
+| **Cloud Database** | Firebase Realtime Database |
+| **Authentication** | Demo accounts (Firebase Auth partially integrated) |
+| **Min. Android** | API 26 (Android 8.0) |
+| **Build System** | Gradle (Kotlin DSL), AGP 9.0.0 |
+
+### Data Flow
+
+```mermaid
+graph LR
+    A[App Start] --> B{Firebase Available?}
+    B -->|Yes| C[Load from Firebase]
+    B -->|No| D[Load Mock Data]
+    C --> E[App State Ready]
+    D --> E
+    E --> F[20 Screens via Compose Navigation]
+```
+
+---
+
+## 📂 Project Structure
 
 ```
 app/src/main/java/com/example/wgmanager/
-├── MainActivity.kt                  # Einstiegspunkt, Navigation, Theme
+├── MainActivity.kt                    # Entry point, navigation, theme
 ├── data/
-│   ├── DataStore.kt                 # Zentraler Datenspeicher (16 Datenklassen, 10 Enums)
-│   ├── FirebaseSync.kt              # Firebase Realtime DB Operationen
-│   ├── FirebaseAuthManager.kt       # Firebase Authentication Wrapper
-│   ├── LocalDatabase.kt             # Vorbereitung fuer lokalen SQLite-Cache (aktuell nicht aktiv genutzt)
-│   ├── Localization.kt              # DE/EN Übersetzungen
-│   └── PdfExporter.kt               # PDF-Export für Einkaufslisten
+│   ├── DataStore.kt                   # Central data store (16 data classes, 10 enums)
+│   ├── FirebaseSync.kt                # Firebase Realtime DB operations
+│   ├── FirebaseAuthManager.kt         # Firebase Authentication wrapper
+│   ├── LocalDatabase.kt               # SQLite cache (prepared, not active)
+│   ├── Localization.kt                # DE/EN translations
+│   └── PdfExporter.kt                 # PDF export for shopping lists
 ├── ui/
-│   ├── navigation/AppScreen.kt      # Enum aller 20 Screens
-│   ├── components/CommonComponents.kt # Wiederverwendbare UI-Bausteine
-│   ├── theme/                        # Material 3 Theme, Farben, Typographie
-│   └── screens/                      # 20 Bildschirme (je eine Datei)
-│       ├── LoginScreen.kt           # Auth-Flow (Login/Register/2FA)
-│       ├── DashboardScreen.kt       # Hauptbildschirm nach Login
-│       ├── ShoppingScreen.kt        # Einkauf + Finanzen + Vorrat
-│       ├── CleaningScreen.kt        # Putzplan mit Rotation
-│       ├── CalendarScreen.kt        # WG-Kalender
-│       ├── MealPlannerScreen.kt     # Essensplan + Rezepte
-│       ├── VaultScreen.kt           # Gemeinsame Passwörter/IBAN
-│       ├── RewardsScreen.kt         # Belohnungs-Shop
-│       ├── WallOfFameScreen.kt      # Leaderboard
-│       ├── BlackboardScreen.kt      # Beschwerden & Umfragen
-│       ├── CrewScreen.kt            # Mitglieder-Verwaltung
-│       ├── RecurringCostsScreen.kt  # Fixkosten
-│       ├── GuestPassScreen.kt       # Gäste-Pässe
-│       ├── SmartHomeScreen.kt       # Smart-Home-Szenen
-│       ├── AnalyticsScreen.kt       # Statistiken
-│       ├── ProfileScreen.kt         # Profil & Einstellungen
-│       ├── WGFinderScreen.kt        # WG suchen & beitreten
-│       ├── OnboardingScreen.kt      # Neue Mitbewohner einführen
-│       ├── SystemPanelScreen.kt     # Super-Admin Panel
-│       └── SplashScreen.kt          # Ladebildschirm
+│   ├── navigation/AppScreen.kt        # Enum of all 20 screens
+│   ├── components/CommonComponents.kt # Reusable UI building blocks
+│   ├── theme/                         # Material 3 theme, colors, typography
+│   └── screens/                       # 20 screens (one file each)
+│       ├── LoginScreen.kt             # Auth flow
+│       ├── DashboardScreen.kt         # Main screen after login
+│       ├── ShoppingScreen.kt          # Shopping + finances + pantry
+│       ├── CleaningScreen.kt          # Cleaning schedule with rotation
+│       ├── CalendarScreen.kt          # Shared WG calendar
+│       ├── MealPlannerScreen.kt       # Meal plan + recipes
+│       ├── VaultScreen.kt             # Shared passwords/IBAN
+│       ├── RewardsScreen.kt           # Rewards shop
+│       ├── WallOfFameScreen.kt        # Leaderboard
+│       ├── BlackboardScreen.kt        # Complaints & polls
+│       ├── CrewScreen.kt              # Member management
+│       ├── RecurringCostsScreen.kt    # Fixed monthly costs
+│       ├── GuestPassScreen.kt         # Guest access passes
+│       ├── SmartHomeScreen.kt         # Smart home scenes
+│       ├── AnalyticsScreen.kt         # Statistics
+│       ├── ProfileScreen.kt           # Profile & settings
+│       ├── WGFinderScreen.kt          # Find & join a WG
+│       ├── OnboardingScreen.kt        # New roommate onboarding
+│       ├── SystemPanelScreen.kt       # Super Admin panel
+│       └── SplashScreen.kt            # Loading screen
 ```
 
-### Datenmodelle (16 Data Classes)
+---
 
-| Klasse          | Beschreibung                              |
-| --------------- | ----------------------------------------- |
-| `User`          | Benutzer mit Rolle, Punkte, Status, Theme |
-| `WG`            | Wohngemeinschaft mit Regeln & Budget      |
-| `ShoppingItem`  | Einkaufs-Artikel mit Preis & Käufer       |
-| `Task`          | Putzaufgabe mit Zuweisung & Streak        |
-| `Ticket`        | Beschwerde, Lob oder Umfrage              |
-| `CalendarEvent` | Kalender-Ereignis mit Typ & Emoji         |
-| `Recipe`        | Rezept mit Zutaten & Schwierigkeit        |
-| `MealPlanDay`   | Ein Tag im Essensplan                     |
-| `VaultItem`     | Gespeichertes Geheimnis (WiFi, IBAN etc.) |
-| `RewardItem`    | Belohnung im Punkteshop                   |
-| `JoinRequest`   | Beitrittsanfrage an eine WG               |
-| `RecurringCost` | Monatliche Fixkosten                      |
-| `GuestPass`     | Gäste-Zugangscode                         |
-| `SmartScene`    | Smart-Home-Szene                          |
-| `OnboardingItem`| Onboarding-Schritt                        |
-| `PantryItem`    | Vorratskammer-Artikel                     |
+## 📊 Data Models
+
+<details>
+<summary><strong>16 Data Classes</strong> (click to expand)</summary>
+
+| Class | Description |
+|-------|-------------|
+| `User` | User with role, points, status, theme |
+| `WG` | Shared apartment with rules & budget |
+| `ShoppingItem` | Shopping article with price & buyer |
+| `Task` | Cleaning task with assignment & streak |
+| `Ticket` | Complaint, praise, or poll |
+| `CalendarEvent` | Calendar event with type & emoji |
+| `Recipe` | Recipe with ingredients & difficulty |
+| `MealPlanDay` | One day in the meal plan |
+| `VaultItem` | Stored secret (WiFi, IBAN, etc.) |
+| `RewardItem` | Reward in the points shop |
+| `JoinRequest` | Request to join a WG |
+| `RecurringCost` | Monthly fixed cost |
+| `GuestPass` | Guest access code |
+| `SmartScene` | Smart home scene |
+| `OnboardingItem` | Onboarding step |
+| `PantryItem` | Pantry inventory item |
+
+</details>
 
 ---
 
-## Aktueller Firebase-Status
+## 🚀 Getting Started
 
-Die vollständige Ende-zu-Ende-Anbindung an Firebase wurde im Projektzeitraum nicht fertiggestellt.  
-Für die Demonstration verwenden wir deshalb vordefinierte Muster-Zugangsdaten pro Rolle.
+### Prerequisites
 
-### Muster-Zugangsdaten
+- [Android Studio](https://developer.android.com/studio) (Ladybug or newer)
+- Android SDK 26+
+- A Firebase project (optional — app works with mock data)
 
-> Passwort für die Demo-Accounts: `1234`
-
-| Rolle | E-Mail | Hinweis |
-| ----- | ------ | ------- |
-| User | `max@wg.com` | Standard-Mitbewohner mit WG |
-| Admin | `admin@wg.com` | Admin-Rechte in der WG |
-| Super Admin | `super@wg.com` | Zugriff auf System-Panel |
-| User (ohne WG) | `new@wg.com` | Startet im WG-Finder/Onboarding |
-
----
-## APK bauen
+### Build & Run
 
 ```bash
-# Debug-APK (Android Studio)
-Build → Build Bundle(s) / APK(s) → Build APK(s)
-# Ausgabe: app/build/outputs/apk/debug/app-debug.apk
+# Clone the repository
+git clone https://github.com/Nejy190501/WGManager.git
+cd WGManager
 
-# Oder via Terminal:
+# Build the debug APK
 ./gradlew assembleDebug
+
+# Output: app/build/outputs/apk/debug/app-debug.apk
 ```
 
+Or in Android Studio: `Build → Build Bundle(s) / APK(s) → Build APK(s)`
+
+### Demo Credentials
+
+> 🔑 Password for all demo accounts: `1234`
+
+| Role | Email | Access |
+|------|-------|--------|
+| 👤 User | `max@wg.com` | Standard roommate with WG |
+| 🛡️ Admin | `admin@wg.com` | Admin rights in the WG |
+| ⚡ Super Admin | `super@wg.com` | System panel access |
+| 🆕 New User | `new@wg.com` | Starts in WG Finder / Onboarding |
+
 ---
 
-## Ablaufdiagramm
+## 🎨 Design System
 
-Siehe [ABLAUFDIAGRAMM.md](ABLAUFDIAGRAMM.md) für das vollständige Ablaufdiagramm mit Mermaid-Diagrammen.
+The app uses a custom **Material 3 Design System** with a purple/violet primary palette.
+See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) for the complete specification including:
+- Color palette & semantic colors
+- Spacing system (4dp grid)
+- Typography hierarchy
+- Animation tokens & transitions
+- Component styles (buttons, cards, chips)
 
 ---
 
-## Quellen
+## 📐 Flow Diagram
 
-- https://developer.android.com/kotlin?hl=de
-- https://kotlinlang.org/
-- https://www.imaginarycloud.com/blog/kotlin-vs-java#:~:text=Kotlin%20is%20more%20modern%2C%20with,depends%20on%20your%20project%20needs.
-- https://aistudio.google.com/
-- https://www.youtube.com/playlist?list=PLYx38U7gxBf3pmsHVTUwRT_lGON6ZIBHi
-- https://www.youtube.com/watch?v=N8p7IJiwSLA
-- https://michaelkipp.de/android/hilfe.html
-- https://michaelkipp.de/android/intro.html
-- https://michaelkipp.de/android/erste-app.html
-- https://michaelkipp.de/android/layout.html
-- https://michaelkipp.de/android/interaktion.html
-- https://michaelkipp.de/android/ressourcen.html
-- https://michaelkipp.de/android/daten.html
-- https://michaelkipp.de/android/daten2.html
-- https://michaelkipp.de/android/intents.html
-- https://michaelkipp.de/android/layout2.html
-- KI als Unterstützung bei der Fehlersuche und Erweiterung von Ideen (ChatGPT, Google Gemini)
+See [ABLAUFDIAGRAMM.md](ABLAUFDIAGRAMM.md) for the complete app flow diagram with Mermaid diagrams.
+
+---
+
+## 📚 References
+
+- [Android Developer Documentation (Kotlin)](https://developer.android.com/kotlin)
+- [Kotlin Official Documentation](https://kotlinlang.org/)
+- [Firebase Realtime Database](https://firebase.google.com/docs/database)
+- [Jetpack Compose Documentation](https://developer.android.com/jetpack/compose)
+- [Prof. Michael Kipp — Android Course Materials](https://michaelkipp.de/android/)
+- [Phillip Lackner — Android Development Playlist](https://www.youtube.com/playlist?list=PLYx38U7gxBf3pmsHVTUwRT_lGON6ZIBHi)
+- AI assistants (ChatGPT, Google Gemini) for debugging support and idea exploration
+
+---
+
+## 👤 Author
+
+**Nkwane Ebongue, Jean Yves** — s_nkwaneebongue24@stud.hwr-berlin.de
+
+**Supervisor:** Prof. Holger Zimmermann — HWR Berlin
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+---
+
+<p align="center">
+  Made with 💜 using Kotlin & Jetpack Compose · HWR Berlin · Summer 2026
+</p>
