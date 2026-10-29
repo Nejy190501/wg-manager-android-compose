@@ -1,20 +1,34 @@
 # 🏠 WG Manager — Smart Shared Living
 
-> **Course:** App Development with Android — HWR Berlin, Summer 2026
-> **Supervisor:** Prof. Holger Zimmermann
+> **Course:** App Development with Android — HWR Berlin, Summer 2026  
+> **Author:** Jean Yves Nkwane · **Supervisor:** Prof. Holger Zimmermann  
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?logo=jetpack-compose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Firebase](https://img.shields.io/badge/Firebase-Realtime_DB-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Android](https://img.shields.io/badge/Android-8.0%2B_(API_26)-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![Java 17](https://img.shields.io/badge/Java-17_LTS-ED8B00?logo=openjdk&logoColor=white)](https://adoptium.net/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.0_Release-3DDC84?logo=android&logoColor=white)](release/app-debug.apk)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0_Release-3DDC84?style=for-the-badge&logo=android&logoColor=white)](release/app-debug.apk)
+
+---
+
+## 📥 Direct APK Download
+
+Ready to test on your Android device?
+
+👉 **[Download Latest APK (v1.0)](release/app-debug.apk)** *(~23.2 MB)*
+
+> **Installation Quick Guide:**
+> 1. Download `app-debug.apk` directly on your Android phone or transfer via USB.
+> 2. Open the file and tap **Install** *(allow "Install unknown apps" if prompted)*.
+> 3. Launch the app and log in using any of the [Demo Credentials](#-demo-credentials) below!
 
 ---
 
 ## 📱 About
 
-**WG Manager** is a comprehensive Android app for managing shared apartments (*Wohngemeinschaft*).
+**WG Manager** is a comprehensive Android app for managing shared apartments (*Wohngemeinschaft*).  
 It digitizes every aspect of co-living — from shopping lists and cleaning schedules to finance tracking, a shared vault, and even smart home scene control.
 
 Built with **Kotlin**, **Jetpack Compose (Material 3)**, and **Firebase**, the app features **20 screens**, **16 data models**, and a **role-based access system** (User / Admin / Super Admin).
@@ -90,11 +104,13 @@ Built with **Kotlin**, **Jetpack Compose (Material 3)**, and **Firebase**, the a
 |-----------|-----------|
 | **Language** | Kotlin 2.2.10 |
 | **UI Framework** | Jetpack Compose (Material 3) |
+| **JDK Version** | Java 17 LTS (Eclipse Temurin) |
 | **Architecture** | Single-Activity, state-based navigation |
 | **Cloud Database** | Firebase Realtime Database |
 | **Authentication** | Demo accounts (Firebase Auth partially integrated) |
 | **Min. Android** | API 26 (Android 8.0) |
-| **Build System** | Gradle (Kotlin DSL), AGP 9.0.0 |
+| **Target SDK** | API 35 (Android 15) |
+| **Build System** | Gradle 9.1 (Kotlin DSL), AGP 9.0 |
 
 ### Data Flow
 
@@ -183,28 +199,30 @@ app/src/main/java/com/example/wgmanager/
 
 ### Prerequisites
 
+- [Java Development Kit (JDK 17)](https://adoptium.net/)
 - [Android Studio](https://developer.android.com/studio) (Ladybug or newer)
-- Android SDK 26+
-- A Firebase project (optional — app works with mock data)
+- Android SDK 26+ (Target SDK 35)
+- A Firebase project (optional — app includes pre-configured mock data)
 
-### Build & Run
+### Build & Run via Terminal
 
 ```bash
 # Clone the repository
-git clone https://github.com/Nejy190501/WGManager.git
-cd WGManager
+git clone https://github.com/Nejy190501/wg-manager-android-compose.git
+cd wg-manager-android-compose
 
 # Build the debug APK
 ./gradlew assembleDebug
 
-# Output: app/build/outputs/apk/debug/app-debug.apk
+# Output location:
+# app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Or in Android Studio: `Build → Build Bundle(s) / APK(s) → Build APK(s)`
+Or open directly in Android Studio: `File → Open...` and select the project directory.
 
-### Demo Credentials
+### 🔑 Demo Credentials
 
-> 🔑 Password for all demo accounts: `1234`
+> Password for all demo accounts: `1234`
 
 | Role | Email | Access |
 |------|-------|--------|
@@ -217,7 +235,7 @@ Or in Android Studio: `Build → Build Bundle(s) / APK(s) → Build APK(s)`
 
 ## 🎨 Design System
 
-The app uses a custom **Material 3 Design System** with a purple/violet primary palette.
+The app uses a custom **Material 3 Design System** with a purple/violet primary palette.  
 See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) for the complete specification including:
 - Color palette & semantic colors
 - Spacing system (4dp grid)
@@ -229,27 +247,19 @@ See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) for the complete specification includin
 
 ## 📐 Flow Diagram
 
-See [ABLAUFDIAGRAMM.md](ABLAUFDIAGRAMM.md) for the complete app flow diagram with Mermaid diagrams.
-
----
-
-## 📚 References
-
-- [Android Developer Documentation (Kotlin)](https://developer.android.com/kotlin)
-- [Kotlin Official Documentation](https://kotlinlang.org/)
-- [Firebase Realtime Database](https://firebase.google.com/docs/database)
-- [Jetpack Compose Documentation](https://developer.android.com/jetpack/compose)
-- [Prof. Michael Kipp — Android Course Materials](https://michaelkipp.de/android/)
-- [Phillip Lackner — Android Development Playlist](https://www.youtube.com/playlist?list=PLYx38U7gxBf3pmsHVTUwRT_lGON6ZIBHi)
-- AI assistants (ChatGPT, Google Gemini) for debugging support and idea exploration
+See [ABLAUFDIAGRAMM.md](ABLAUFDIAGRAMM.md) for the complete app architecture and flow diagram with Mermaid visualizations.
 
 ---
 
 ## 👤 Author
 
-**Nkwane Ebongue, Jean Yves** — s_nkwaneebongue24@stud.hwr-berlin.de
+**Jean Yves Nkwane**  
+🎓 B.Sc. Business Informatics (*Wirtschaftsinformatik*) @ Hochschule für Wirtschaft und Recht Berlin (HWR Berlin)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/yves-nkwane-587ab720b)  
+- 📂 [GitHub Profile](https://github.com/Nejy190501)  
+- ✉️ [jynkwa@gmail.com](mailto:jynkwa@gmail.com)  
 
-**Supervisor:** Prof. Holger Zimmermann — HWR Berlin
+**Academic Supervisor:** Prof. Holger Zimmermann — HWR Berlin  
 
 ---
 
@@ -260,5 +270,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ---
 
 <p align="center">
-  Made with 💜 using Kotlin & Jetpack Compose · HWR Berlin · Summer 2026
+  Made with 💜 using Kotlin & Jetpack Compose · HWR Berlin · 2026
 </p>
