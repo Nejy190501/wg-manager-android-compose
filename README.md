@@ -8,6 +8,7 @@
 [![Firebase](https://img.shields.io/badge/Firebase-Realtime_DB-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Android](https://img.shields.io/badge/Android-8.0%2B_(API_26)-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0_Release-3DDC84?logo=android&logoColor=white)](release/app-debug.apk)
 
 ---
 

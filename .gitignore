@@ -1,5 +1,6 @@
 # Built APKs and bundles
 *.apk
+!release/*.apk
 *.aab
 *.ap_
 
