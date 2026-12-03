@@ -272,3 +272,12 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 <p align="center">
   Made with 💜 using Kotlin & Jetpack Compose · HWR Berlin · 2026
 </p>
+
+
+---
+
+## 🔒 Security & Production Notes
+
+- **Demo Data Only:** `firebase_database.json` and the prefilled login credentials (`1234`) are strictly academic demonstration fixtures using fictional accounts.
+- **Backup Hardening:** `android:allowBackup="false"` is enabled in `AndroidManifest.xml` to prevent unintended local data extraction via ADB.
+- **Production Checklist:** Before deploying outside a university demo, enable full **Firebase Authentication** (replacing client-side demo passwords), enforce authenticated **Firebase Realtime Database Rules** (`auth != null`), and encrypt sensitive *Vault* fields with Android Keystore / `EncryptedSharedPreferences`.
