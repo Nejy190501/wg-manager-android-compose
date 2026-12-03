@@ -1,6 +1,6 @@
 # 🏠 WG Manager — Smart Shared Living
 
-> **Course:** App Development with Android — HWR Berlin, Summer 2026  
+> **Course:** App Development with Android — HWR Berlin, Winter 2025/26  
 > **Author:** Jean Yves Nkwane · **Supervisor:** Prof. Holger Zimmermann  
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
