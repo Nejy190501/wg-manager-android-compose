@@ -255,7 +255,7 @@ See [ABLAUFDIAGRAMM.md](ABLAUFDIAGRAMM.md) for the complete app architecture and
 
 **Jean Yves Nkwane**  
 🎓 B.Sc. Business Informatics (*Wirtschaftsinformatik*) @ Hochschule für Wirtschaft und Recht Berlin (HWR Berlin)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/yves-nkwane-587ab720b)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/jean-yves-nkwane)  
 - 📂 [GitHub Profile](https://github.com/Nejy190501)  
 - ✉️ [jynkwa@gmail.com](mailto:jynkwa@gmail.com)  
 
